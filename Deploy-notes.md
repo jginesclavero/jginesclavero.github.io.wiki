@@ -1,6 +1,9 @@
 # Welcome to the jginesclavero.github.io wiki!
+## NPM notes
+* Deploy: `npm run deploy`
+
 ## Gatsby notes
-* New gatsby from a branch: gatsby new [site-name] 'https://github.com/[repo].git#[branch]'
+* New gatsby from a branch: `gatsby new [site-name] 'https://github.com/[repo].git#[branch]'`
 
 ##  LXC Notes
 * List: `lxc list`

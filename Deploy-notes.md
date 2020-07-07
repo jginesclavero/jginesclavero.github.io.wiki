@@ -19,3 +19,4 @@
       parent: lxdbr0
       type: nic`
   </code></pre>
+* Exporting a container: https://superadmin.es/blog/devops/backup-contenedores-lxd/

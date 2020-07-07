@@ -11,3 +11,11 @@
 * Shell: `lxc shell [lxc-cont-name]`
 * Share a directory: `lxc config device add [lxc-cont-name] shareddir1 disk path=/root/[dest_dir] source=/home/[username]/[origin_dir]`
 * Rm a shared directory: `lxc config device remove [lxc-cont-name] shareddir1`
+* Default network config:
+  <pre><code> devices:
+    eth0:
+      name: eth0
+      nictype: bridged
+      parent: lxdbr0
+      type: nic`
+  </code></pre>

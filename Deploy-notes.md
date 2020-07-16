@@ -19,4 +19,4 @@
       parent: lxdbr0
       type: nic`
   </code></pre>
-* Exporting a container: https://superadmin.es/blog/devops/backup-contenedores-lxd/
+* Exporting a container: https://serverfault.com/questions/759170/copy-lxd-containers-between-hosts

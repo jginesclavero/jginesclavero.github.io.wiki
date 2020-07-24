@@ -8,7 +8,7 @@
 ##  LXC Notes
 * List: `lxc list`
 * Start: `lxc start [lxc-cont-name]`
-* Shell: `lxc shell [lxc-cont-name]`
+* Shell: `lxc exec [lxc-cont-name] -- su --login ubuntu`
 * Share a directory: `lxc config device add [lxc-cont-name] shareddir1 disk path=/root/[dest_dir] source=/home/[username]/[origin_dir]`
 * Rm a shared directory: `lxc config device remove [lxc-cont-name] shareddir1`
 * Default network config:
@@ -28,4 +28,4 @@
      lxc profile edit [profile-name]
    </code></pre>
   - Import the image: `lxc image import [img-file].tar.gz --alias [img-name]`
-  - Launch a container from an image: `lxc launch [img-name] [container-name] -p [profile-name]`
+  - Launch a container from an image: `lxc launch [img-name] [lxc-cont-name] -p [profile-name]`

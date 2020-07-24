@@ -23,5 +23,9 @@
 * Exporting a container: https://serverfault.com/questions/759170/copy-lxd-containers-between-hosts
 * Importing a container:
   - create the containter profile: 
+   <pre><code>
+     lxc profile create [profile-name]
+     lxc profile edit [profile-name]
+   </code></pre>
   - import the image: `lxc image import [img-file].tar.gz --alias [img-name]`
   - launch a container from an image: `lxc launch [img-name] [container-name] -p [profile-name]`

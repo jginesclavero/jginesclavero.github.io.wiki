@@ -16,7 +16,7 @@
     eth0:
       name: eth0
       nictype: bridged
-      parent: lxdbr0
+      parent: [network interface created in the initial process]
       type: nic
   </code></pre>
 * GUI apps: https://blog.simos.info/how-to-run-graphics-accelerated-gui-apps-in-lxd-containers-on-your-ubuntu-desktop/
